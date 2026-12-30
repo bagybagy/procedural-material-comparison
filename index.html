@@ -77,7 +77,7 @@ footer.settings-open #pose,footer.settings-open #paint,footer.settings-open #bon
 <a href="details.html">制作工程・実測 ↗</a></nav>
 <p class="comparison-summary">同じ形状・動き・照明で、材質用の画像テクスチャを一切使わず、ほぼ同等の質感を再現。拡大して鱗・泥・金属の細部を比較できます。</p><section class="forms">
 <span class="source a">左：画像テクスチャ ／ 右：プロシージャルテクスチャ（同一高密度形状）</span><div class="group" id="area"></div>
-<span id="metrics"></span><div class="key-metrics"><span>画像・非圧縮（RGBA8）<b>883.3 MiB</b></span><span>画像・GPU圧縮（BC7）<b>227.3 MiB</b></span><span class="result">プロシージャル（画像なし）<b>約8.7 MiB</b></span><span>1体のGPU描画時間（実測）<b id="gpu-stat">0.525 → 0.531 ms</b></span><span class="meta">容量は距離別4段階・地域差7種の試算。<b>実JPEG/PNG基準 46.5→8.7 MiB（−81.3%）</b> GPU: RTX 5070 Ti <a href="details.html">制作工程・計測条件</a></span></div>
+<span id="metrics"></span><div class="key-metrics"><span>RGBA8（理論容量）<b>883.3 MiB</b></span><span>BC7（理論容量・未実装）<b>227.3 MiB</b></span><span class="result">画像なし（実データ＋コードの試算）<b>約8.7 MiB</b></span><span>1体のGPU描画時間（実測）<b id="gpu-stat">0.525 → 0.531 ms</b></span><span class="meta">同じ4段階LOD・地域差7種の条件。RGBA8/BC7は全ミップの理論値。BC7は今回の実装・実測ではありません。<b>実JPEG/PNG＋共通LOD 46.5 MiB → 数式材質の構成試算 8.7 MiB（−81.3%）</b> GPU: RTX 5070 Ti <a href="details.html">制作工程・計測条件</a></span></div>
 </section></header>
 <main><canvas id="screen" aria-label="Flash 自作材質の比較"></canvas><div id="message">3Dモデルを読み込み中です（リアルタイム描画）</div></main>
 <footer>
