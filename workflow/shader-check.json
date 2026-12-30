@@ -1,0 +1,419 @@
+{
+  "04A": {
+    "key": "04A",
+    "part": "base",
+    "res": 4096,
+    "ref": {
+      "name": "stored",
+      "targets": 8,
+      "bones": 36,
+      "triangles": 299910,
+      "vertices": 170161,
+      "clips": [
+        [
+          "Walk",
+          4.699999809265137
+        ],
+        [
+          "Brace",
+          3.5999999046325684
+        ]
+      ],
+      "texture": 4096,
+      "normal": 2048
+    },
+    "test": {
+      "name": "memory",
+      "targets": 8,
+      "bones": 36,
+      "triangles": 299910,
+      "vertices": 170161,
+      "clips": [
+        [
+          "Walk",
+          4.699999809265137
+        ],
+        [
+          "Brace",
+          3.5999999046325684
+        ]
+      ],
+      "texture": 0,
+      "normal": 0
+    },
+    "cache": {
+      "id": "04A/base",
+      "hit": false,
+      "serial": 1,
+      "used": 8848372,
+      "keys": [
+        "04A/base"
+      ],
+      "sharedFields": 1,
+      "builds": 1,
+      "hits": 0,
+      "shared": false,
+      "sharedGeometry": false
+    },
+    "readMs": 648.3000000007451,
+    "generateMs": 5452.79999999702,
+    "parseMs": 63.100000001490116,
+    "refMs": 2801.5,
+    "worker": {
+      "stages": {
+        "topology": 421.5,
+        "zones": 480.4,
+        "curvature": 1900.2,
+        "occlusion": 2480.5,
+        "anatomy": 152.9
+      },
+      "workerMs": 5448.7,
+      "grooves": 17007,
+      "welded": 149957,
+      "cpuMapBytes": 0,
+      "featureBytes": 8848372,
+      "perVertexFloats": 13
+    },
+    "direct": {
+      "active": true,
+      "biome": 0,
+      "materialMaps": [],
+      "vertexFieldBytes": 8848372
+    },
+    "firstDrawMs": 486.19999999925494,
+    "firstPresentMs": 9452,
+    "reuse": {
+      "identical": true,
+      "count": 32,
+      "elapsedMs": 0,
+      "builds": 1,
+      "texUnits": 8
+    },
+    "poses": {
+      "main": {
+        "meanAbsoluteRGB255": 0.978,
+        "p95": 4,
+        "over16Pct": 0.17,
+        "poseEqual": true,
+        "pixels": 267264
+      },
+      "face": {
+        "meanAbsoluteRGB255": 1.233,
+        "p95": 5,
+        "over16Pct": 0.34,
+        "poseEqual": true,
+        "pixels": 267264
+      },
+      "crown": {
+        "meanAbsoluteRGB255": 1.03,
+        "p95": 4,
+        "over16Pct": 0.05,
+        "poseEqual": true,
+        "pixels": 267264
+      },
+      "joint": {
+        "meanAbsoluteRGB255": 1.196,
+        "p95": 4,
+        "over16Pct": 0.06,
+        "poseEqual": true,
+        "pixels": 267264
+      }
+    },
+    "variations": {
+      "river": {
+        "direct": {
+          "active": true,
+          "biome": 1,
+          "materialMaps": [],
+          "vertexFieldBytes": 8848372
+        },
+        "cache": {
+          "id": "04A/river",
+          "hit": false,
+          "serial": 2,
+          "used": 8848372,
+          "keys": [
+            "04A/base",
+            "04A/river"
+          ],
+          "sharedFields": 1,
+          "builds": 1,
+          "hits": 32,
+          "shared": false,
+          "sharedGeometry": false
+        },
+        "fieldsMs": 0.19999999925494194,
+        "visual": {
+          "meanAbsoluteRGB255": 0.964,
+          "p95": 4,
+          "over16Pct": 0.27,
+          "poseEqual": true,
+          "pixels": 290496
+        }
+      },
+      "snow": {
+        "direct": {
+          "active": true,
+          "biome": 2,
+          "materialMaps": [],
+          "vertexFieldBytes": 8848372
+        },
+        "cache": {
+          "id": "04A/snow",
+          "hit": false,
+          "serial": 3,
+          "used": 8848372,
+          "keys": [
+            "04A/base",
+            "04A/river",
+            "04A/snow"
+          ],
+          "sharedFields": 1,
+          "builds": 1,
+          "hits": 32,
+          "shared": false,
+          "sharedGeometry": false
+        },
+        "fieldsMs": 0.10000000149011612,
+        "visual": {
+          "meanAbsoluteRGB255": 1.737,
+          "p95": 8,
+          "over16Pct": 1.88,
+          "poseEqual": true,
+          "pixels": 290496
+        }
+      },
+      "coast": {
+        "direct": {
+          "active": true,
+          "biome": 3,
+          "materialMaps": [],
+          "vertexFieldBytes": 8848372
+        },
+        "cache": {
+          "id": "04A/coast",
+          "hit": false,
+          "serial": 4,
+          "used": 8848372,
+          "keys": [
+            "04A/base",
+            "04A/river",
+            "04A/snow",
+            "04A/coast"
+          ],
+          "sharedFields": 1,
+          "builds": 1,
+          "hits": 32,
+          "shared": false,
+          "sharedGeometry": false
+        },
+        "fieldsMs": 0,
+        "visual": {
+          "meanAbsoluteRGB255": 1.482,
+          "p95": 7,
+          "over16Pct": 1.2,
+          "poseEqual": true,
+          "pixels": 290496
+        }
+      }
+    }
+  },
+  "02": {
+    "key": "02",
+    "part": "base",
+    "res": 4096,
+    "ref": {
+      "name": "stored",
+      "targets": 8,
+      "bones": 50,
+      "triangles": 299216,
+      "vertices": 172254,
+      "clips": [
+        [
+          "Walk",
+          5.400000095367432
+        ],
+        [
+          "Brace",
+          4
+        ]
+      ],
+      "texture": 4096,
+      "normal": 2048
+    },
+    "test": {
+      "name": "memory",
+      "targets": 8,
+      "bones": 50,
+      "triangles": 299216,
+      "vertices": 172254,
+      "clips": [
+        [
+          "Walk",
+          5.400000095367432
+        ],
+        [
+          "Brace",
+          4
+        ]
+      ],
+      "texture": 0,
+      "normal": 0
+    },
+    "cache": {
+      "id": "02/base",
+      "hit": false,
+      "serial": 5,
+      "used": 17805580,
+      "keys": [
+        "04A/base",
+        "04A/river",
+        "04A/snow",
+        "04A/coast",
+        "02/base"
+      ],
+      "sharedFields": 2,
+      "builds": 2,
+      "hits": 32,
+      "shared": false,
+      "sharedGeometry": false
+    },
+    "readMs": 675.1999999992549,
+    "generateMs": 6556,
+    "parseMs": 43.69999999925494,
+    "refMs": 3835.300000000745,
+    "worker": {
+      "stages": {
+        "topology": 389.7,
+        "zones": 630.7,
+        "curvature": 2156.1,
+        "occlusion": 3353.9,
+        "anatomy": 8.9
+      },
+      "workerMs": 6553.3,
+      "grooves": 0,
+      "welded": 149604,
+      "cpuMapBytes": 0,
+      "featureBytes": 8957208,
+      "perVertexFloats": 13
+    },
+    "direct": {
+      "active": true,
+      "biome": 0,
+      "materialMaps": [],
+      "vertexFieldBytes": 8957208
+    },
+    "firstDrawMs": 353.19999999925494,
+    "firstPresentMs": 11463.39999999851,
+    "reuse": {
+      "identical": true,
+      "count": 32,
+      "elapsedMs": 0.10000000149011612,
+      "builds": 2,
+      "texUnits": 9
+    },
+    "poses": {
+      "main": {
+        "meanAbsoluteRGB255": 0.859,
+        "p95": 4,
+        "over16Pct": 0.14,
+        "poseEqual": true,
+        "pixels": 267264
+      },
+      "face": {
+        "meanAbsoluteRGB255": 1.007,
+        "p95": 4,
+        "over16Pct": 0.14,
+        "poseEqual": true,
+        "pixels": 267264
+      },
+      "crown": {
+        "meanAbsoluteRGB255": 1.019,
+        "p95": 4,
+        "over16Pct": 0.11,
+        "poseEqual": true,
+        "pixels": 267264
+      },
+      "joint": {
+        "meanAbsoluteRGB255": 1.478,
+        "p95": 6,
+        "over16Pct": 0.25,
+        "poseEqual": true,
+        "pixels": 267264
+      }
+    },
+    "variations": {
+      "forest": {
+        "direct": {
+          "active": true,
+          "biome": 1,
+          "materialMaps": [],
+          "vertexFieldBytes": 8957208
+        },
+        "cache": {
+          "id": "02/forest",
+          "hit": false,
+          "serial": 6,
+          "used": 17805580,
+          "keys": [
+            "04A/base",
+            "04A/river",
+            "04A/snow",
+            "04A/coast",
+            "02/base",
+            "02/forest"
+          ],
+          "sharedFields": 2,
+          "builds": 2,
+          "hits": 64,
+          "shared": false,
+          "sharedGeometry": false
+        },
+        "fieldsMs": 0.09999999776482582,
+        "visual": {
+          "meanAbsoluteRGB255": 1.212,
+          "p95": 6,
+          "over16Pct": 0.31,
+          "poseEqual": true,
+          "pixels": 290496
+        }
+      },
+      "lake": {
+        "direct": {
+          "active": true,
+          "biome": 2,
+          "materialMaps": [],
+          "vertexFieldBytes": 8957208
+        },
+        "cache": {
+          "id": "02/lake",
+          "hit": false,
+          "serial": 7,
+          "used": 17805580,
+          "keys": [
+            "04A/base",
+            "04A/river",
+            "04A/snow",
+            "04A/coast",
+            "02/base",
+            "02/forest",
+            "02/lake"
+          ],
+          "sharedFields": 2,
+          "builds": 2,
+          "hits": 64,
+          "shared": false,
+          "sharedGeometry": false
+        },
+        "fieldsMs": 0,
+        "visual": {
+          "meanAbsoluteRGB255": 1.836,
+          "p95": 9,
+          "over16Pct": 2.46,
+          "poseEqual": true,
+          "pixels": 290496
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,778 @@
+{
+  "application": "Direct.html",
+  "offline": true,
+  "worker": "inline Blob",
+  "requests": [
+    "04A-Geometry.js",
+    "02-Geometry.js"
+  ],
+  "device": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "oneMaterialTwoInstancedSkeletons": true,
+  "differentGaitPhases": true,
+  "records": [
+    {
+      "key": "04A",
+      "part": "base",
+      "res": 4096,
+      "ref": {
+        "name": "shared",
+        "targets": 8,
+        "bones": 36,
+        "triangles": 299910,
+        "vertices": 170161,
+        "clips": [
+          [
+            "Walk",
+            4.699999809265137
+          ],
+          [
+            "Brace",
+            3.5999999046325684
+          ]
+        ],
+        "texture": 0,
+        "normal": 0
+      },
+      "test": {
+        "name": "memory",
+        "targets": 8,
+        "bones": 36,
+        "triangles": 299910,
+        "vertices": 170161,
+        "clips": [
+          [
+            "Walk",
+            4.699999809265137
+          ],
+          [
+            "Brace",
+            3.5999999046325684
+          ]
+        ],
+        "texture": 0,
+        "normal": 0
+      },
+      "cache": {
+        "id": "04A/base",
+        "hit": false,
+        "serial": 1,
+        "used": 8848372,
+        "keys": [
+          "04A/base"
+        ],
+        "sharedFields": 1,
+        "builds": 1,
+        "hits": 1,
+        "shared": true,
+        "sharedGeometry": true
+      },
+      "readMs": 1068.199999999255,
+      "generateMs": 7476.5,
+      "parseMs": 43.30000000074506,
+      "refMs": 0.9000000022351742,
+      "worker": {
+        "stages": {
+          "topology": 556.2,
+          "zones": 958.9,
+          "curvature": 2657.3,
+          "occlusion": 3151.1,
+          "anatomy": 143.8
+        },
+        "workerMs": 7472.7,
+        "grooves": 17007,
+        "welded": 149957,
+        "cpuMapBytes": 0,
+        "featureBytes": 8848372,
+        "perVertexFloats": 13
+      },
+      "direct": {
+        "active": true,
+        "biome": 0,
+        "materialMaps": [],
+        "vertexFieldBytes": 8848372
+      },
+      "firstDrawMs": 387.29999999701977,
+      "firstPresentMs": 8976.39999999851
+    },
+    {
+      "key": "04A",
+      "part": "river",
+      "res": 4096,
+      "ref": {
+        "name": "shared",
+        "targets": 8,
+        "bones": 36,
+        "triangles": 299910,
+        "vertices": 170161,
+        "clips": [
+          [
+            "Walk",
+            4.699999809265137
+          ],
+          [
+            "Brace",
+            3.5999999046325684
+          ]
+        ],
+        "texture": 0,
+        "normal": 0
+      },
+      "test": {
+        "name": "memory",
+        "targets": 8,
+        "bones": 36,
+        "triangles": 299910,
+        "vertices": 170161,
+        "clips": [
+          [
+            "Walk",
+            4.699999809265137
+          ],
+          [
+            "Brace",
+            3.5999999046325684
+          ]
+        ],
+        "texture": 0,
+        "normal": 0
+      },
+      "cache": {
+        "id": "04A/river",
+        "hit": false,
+        "serial": 2,
+        "used": 8848372,
+        "keys": [
+          "04A/base",
+          "04A/river"
+        ],
+        "sharedFields": 1,
+        "builds": 1,
+        "hits": 2,
+        "shared": true,
+        "sharedGeometry": true
+      },
+      "readMs": 1,
+      "generateMs": 0,
+      "parseMs": 89.60000000149012,
+      "refMs": 0.5999999977648258,
+      "worker": null,
+      "direct": {
+        "active": true,
+        "biome": 1,
+        "materialMaps": [],
+        "vertexFieldBytes": 8848372
+      },
+      "firstDrawMs": 130.5,
+      "firstPresentMs": 221.69999999925494
+    },
+    {
+      "key": "04A",
+      "part": "snow",
+      "res": 4096,
+      "ref": {
+        "name": "shared",
+        "targets": 8,
+        "bones": 36,
+        "triangles": 299910,
+        "vertices": 170161,
+        "clips": [
+          [
+            "Walk",
+            4.699999809265137
+          ],
+          [
+            "Brace",
+            3.5999999046325684
+          ]
+        ],
+        "texture": 0,
+        "normal": 0
+      },
+      "test": {
+        "name": "memory",
+        "targets": 8,
+        "bones": 36,
+        "triangles": 299910,
+        "vertices": 170161,
+        "clips": [
+          [
+            "Walk",
+            4.699999809265137
+          ],
+          [
+            "Brace",
+            3.5999999046325684
+          ]
+        ],
+        "texture": 0,
+        "normal": 0
+      },
+      "cache": {
+        "id": "04A/snow",
+        "hit": false,
+        "serial": 3,
+        "used": 8848372,
+        "keys": [
+          "04A/base",
+          "04A/river",
+          "04A/snow"
+        ],
+        "sharedFields": 1,
+        "builds": 1,
+        "hits": 3,
+        "shared": true,
+        "sharedGeometry": true
+      },
+      "readMs": 0.4000000022351742,
+      "generateMs": 0.09999999776482582,
+      "parseMs": 102.19999999925494,
+      "refMs": 0.7000000029802322,
+      "worker": null,
+      "direct": {
+        "active": true,
+        "biome": 2,
+        "materialMaps": [],
+        "vertexFieldBytes": 8848372
+      },
+      "firstDrawMs": 140,
+      "firstPresentMs": 243.40000000223517
+    },
+    {
+      "key": "04A",
+      "part": "coast",
+      "res": 4096,
+      "ref": {
+        "name": "shared",
+        "targets": 8,
+        "bones": 36,
+        "triangles": 299910,
+        "vertices": 170161,
+        "clips": [
+          [
+            "Walk",
+            4.699999809265137
+          ],
+          [
+            "Brace",
+            3.5999999046325684
+          ]
+        ],
+        "texture": 0,
+        "normal": 0
+      },
+      "test": {
+        "name": "memory",
+        "targets": 8,
+        "bones": 36,
+        "triangles": 299910,
+        "vertices": 170161,
+        "clips": [
+          [
+            "Walk",
+            4.699999809265137
+          ],
+          [
+            "Brace",
+            3.5999999046325684
+          ]
+        ],
+        "texture": 0,
+        "normal": 0
+      },
+      "cache": {
+        "id": "04A/coast",
+        "hit": false,
+        "serial": 4,
+        "used": 8848372,
+        "keys": [
+          "04A/base",
+          "04A/river",
+          "04A/snow",
+          "04A/coast"
+        ],
+        "sharedFields": 1,
+        "builds": 1,
+        "hits": 4,
+        "shared": true,
+        "sharedGeometry": true
+      },
+      "readMs": 0.5,
+      "generateMs": 0.10000000149011612,
+      "parseMs": 86.89999999850988,
+      "refMs": 0.5,
+      "worker": null,
+      "direct": {
+        "active": true,
+        "biome": 3,
+        "materialMaps": [],
+        "vertexFieldBytes": 8848372
+      },
+      "firstDrawMs": 124.19999999925494,
+      "firstPresentMs": 212.19999999925494
+    },
+    {
+      "key": "04A",
+      "part": "base",
+      "res": 4096,
+      "ref": {
+        "name": "shared",
+        "targets": 8,
+        "bones": 36,
+        "triangles": 299910,
+        "vertices": 170161,
+        "clips": [
+          [
+            "Walk",
+            4.699999809265137
+          ],
+          [
+            "Brace",
+            3.5999999046325684
+          ]
+        ],
+        "texture": 0,
+        "normal": 0
+      },
+      "test": {
+        "name": "memory",
+        "targets": 8,
+        "bones": 36,
+        "triangles": 299910,
+        "vertices": 170161,
+        "clips": [
+          [
+            "Walk",
+            4.699999809265137
+          ],
+          [
+            "Brace",
+            3.5999999046325684
+          ]
+        ],
+        "texture": 0,
+        "normal": 0
+      },
+      "cache": {
+        "id": "04A/base",
+        "hit": true,
+        "serial": 1,
+        "used": 8848372,
+        "keys": [
+          "04A/base",
+          "04A/river",
+          "04A/snow",
+          "04A/coast"
+        ],
+        "sharedFields": 1,
+        "builds": 1,
+        "hits": 6,
+        "shared": true,
+        "sharedGeometry": true
+      },
+      "readMs": 0.30000000074505806,
+      "generateMs": 0.09999999776482582,
+      "parseMs": 41.600000001490116,
+      "refMs": 0.8000000007450581,
+      "worker": null,
+      "direct": {
+        "active": true,
+        "biome": 0,
+        "materialMaps": [],
+        "vertexFieldBytes": 8848372
+      },
+      "firstDrawMs": 156.59999999776483,
+      "firstPresentMs": 199.39999999850988
+    },
+    {
+      "key": "02",
+      "part": "base",
+      "res": 4096,
+      "ref": {
+        "name": "shared",
+        "targets": 8,
+        "bones": 50,
+        "triangles": 299216,
+        "vertices": 172254,
+        "clips": [
+          [
+            "Walk",
+            5.400000095367432
+          ],
+          [
+            "Brace",
+            4
+          ]
+        ],
+        "texture": 0,
+        "normal": 0
+      },
+      "test": {
+        "name": "memory",
+        "targets": 8,
+        "bones": 50,
+        "triangles": 299216,
+        "vertices": 172254,
+        "clips": [
+          [
+            "Walk",
+            5.400000095367432
+          ],
+          [
+            "Brace",
+            4
+          ]
+        ],
+        "texture": 0,
+        "normal": 0
+      },
+      "cache": {
+        "id": "02/base",
+        "hit": false,
+        "serial": 5,
+        "used": 17805580,
+        "keys": [
+          "04A/base",
+          "04A/river",
+          "04A/snow",
+          "04A/coast",
+          "02/base"
+        ],
+        "sharedFields": 2,
+        "builds": 2,
+        "hits": 7,
+        "shared": true,
+        "sharedGeometry": true
+      },
+      "readMs": 687.5,
+      "generateMs": 7282.29999999702,
+      "parseMs": 42.600000001490116,
+      "refMs": 0.8999999985098839,
+      "worker": {
+        "stages": {
+          "topology": 376.8,
+          "zones": 564.7,
+          "curvature": 2176.2,
+          "occlusion": 4139.7,
+          "anatomy": 11.5
+        },
+        "workerMs": 7279.8,
+        "grooves": 0,
+        "welded": 149604,
+        "cpuMapBytes": 0,
+        "featureBytes": 8957208,
+        "perVertexFloats": 13
+      },
+      "direct": {
+        "active": true,
+        "biome": 0,
+        "materialMaps": [],
+        "vertexFieldBytes": 8957208
+      },
+      "firstDrawMs": 169.20000000298023,
+      "firstPresentMs": 8182.5
+    },
+    {
+      "key": "02",
+      "part": "forest",
+      "res": 4096,
+      "ref": {
+        "name": "shared",
+        "targets": 8,
+        "bones": 50,
+        "triangles": 299216,
+        "vertices": 172254,
+        "clips": [
+          [
+            "Walk",
+            5.400000095367432
+          ],
+          [
+            "Brace",
+            4
+          ]
+        ],
+        "texture": 0,
+        "normal": 0
+      },
+      "test": {
+        "name": "memory",
+        "targets": 8,
+        "bones": 50,
+        "triangles": 299216,
+        "vertices": 172254,
+        "clips": [
+          [
+            "Walk",
+            5.400000095367432
+          ],
+          [
+            "Brace",
+            4
+          ]
+        ],
+        "texture": 0,
+        "normal": 0
+      },
+      "cache": {
+        "id": "02/forest",
+        "hit": false,
+        "serial": 6,
+        "used": 17805580,
+        "keys": [
+          "04A/base",
+          "04A/river",
+          "04A/snow",
+          "04A/coast",
+          "02/base",
+          "02/forest"
+        ],
+        "sharedFields": 2,
+        "builds": 2,
+        "hits": 8,
+        "shared": true,
+        "sharedGeometry": true
+      },
+      "readMs": 0.30000000074505806,
+      "generateMs": 0.10000000149011612,
+      "parseMs": 42.599999997764826,
+      "refMs": 0.8000000007450581,
+      "worker": null,
+      "direct": {
+        "active": true,
+        "biome": 1,
+        "materialMaps": [],
+        "vertexFieldBytes": 8957208
+      },
+      "firstDrawMs": 131.60000000149012,
+      "firstPresentMs": 175.40000000223517
+    },
+    {
+      "key": "02",
+      "part": "lake",
+      "res": 4096,
+      "ref": {
+        "name": "shared",
+        "targets": 8,
+        "bones": 50,
+        "triangles": 299216,
+        "vertices": 172254,
+        "clips": [
+          [
+            "Walk",
+            5.400000095367432
+          ],
+          [
+            "Brace",
+            4
+          ]
+        ],
+        "texture": 0,
+        "normal": 0
+      },
+      "test": {
+        "name": "memory",
+        "targets": 8,
+        "bones": 50,
+        "triangles": 299216,
+        "vertices": 172254,
+        "clips": [
+          [
+            "Walk",
+            5.400000095367432
+          ],
+          [
+            "Brace",
+            4
+          ]
+        ],
+        "texture": 0,
+        "normal": 0
+      },
+      "cache": {
+        "id": "02/lake",
+        "hit": false,
+        "serial": 7,
+        "used": 17805580,
+        "keys": [
+          "04A/base",
+          "04A/river",
+          "04A/snow",
+          "04A/coast",
+          "02/base",
+          "02/forest",
+          "02/lake"
+        ],
+        "sharedFields": 2,
+        "builds": 2,
+        "hits": 9,
+        "shared": true,
+        "sharedGeometry": true
+      },
+      "readMs": 0.4000000022351742,
+      "generateMs": 0,
+      "parseMs": 33.79999999701977,
+      "refMs": 0.30000000074505806,
+      "worker": null,
+      "direct": {
+        "active": true,
+        "biome": 2,
+        "materialMaps": [],
+        "vertexFieldBytes": 8957208
+      },
+      "firstDrawMs": 124.60000000149012,
+      "firstPresentMs": 159.10000000149012
+    },
+    {
+      "key": "02",
+      "part": "base",
+      "res": 4096,
+      "ref": {
+        "name": "shared",
+        "targets": 8,
+        "bones": 50,
+        "triangles": 299216,
+        "vertices": 172254,
+        "clips": [
+          [
+            "Walk",
+            5.400000095367432
+          ],
+          [
+            "Brace",
+            4
+          ]
+        ],
+        "texture": 0,
+        "normal": 0
+      },
+      "test": {
+        "name": "memory",
+        "targets": 8,
+        "bones": 50,
+        "triangles": 299216,
+        "vertices": 172254,
+        "clips": [
+          [
+            "Walk",
+            5.400000095367432
+          ],
+          [
+            "Brace",
+            4
+          ]
+        ],
+        "texture": 0,
+        "normal": 0
+      },
+      "cache": {
+        "id": "02/base",
+        "hit": true,
+        "serial": 5,
+        "used": 17805580,
+        "keys": [
+          "04A/base",
+          "04A/river",
+          "04A/snow",
+          "04A/coast",
+          "02/base",
+          "02/forest",
+          "02/lake"
+        ],
+        "sharedFields": 2,
+        "builds": 2,
+        "hits": 11,
+        "shared": true,
+        "sharedGeometry": true
+      },
+      "readMs": 0.30000000074505806,
+      "generateMs": 0,
+      "parseMs": 41.69999999925494,
+      "refMs": 0.4000000022351742,
+      "worker": null,
+      "direct": {
+        "active": true,
+        "biome": 0,
+        "materialMaps": [],
+        "vertexFieldBytes": 8957208
+      },
+      "firstDrawMs": 146.19999999925494,
+      "firstPresentMs": 188.60000000149012
+    },
+    {
+      "key": "04A",
+      "part": "base",
+      "res": 4096,
+      "ref": {
+        "name": "shared",
+        "targets": 8,
+        "bones": 36,
+        "triangles": 299910,
+        "vertices": 170161,
+        "clips": [
+          [
+            "Walk",
+            4.699999809265137
+          ],
+          [
+            "Brace",
+            3.5999999046325684
+          ]
+        ],
+        "texture": 0,
+        "normal": 0
+      },
+      "test": {
+        "name": "memory",
+        "targets": 8,
+        "bones": 36,
+        "triangles": 299910,
+        "vertices": 170161,
+        "clips": [
+          [
+            "Walk",
+            4.699999809265137
+          ],
+          [
+            "Brace",
+            3.5999999046325684
+          ]
+        ],
+        "texture": 0,
+        "normal": 0
+      },
+      "cache": {
+        "id": "04A/base",
+        "hit": true,
+        "serial": 1,
+        "used": 17805580,
+        "keys": [
+          "04A/base",
+          "04A/river",
+          "04A/snow",
+          "04A/coast",
+          "02/base",
+          "02/forest",
+          "02/lake"
+        ],
+        "sharedFields": 2,
+        "builds": 2,
+        "hits": 13,
+        "shared": true,
+        "sharedGeometry": true
+      },
+      "readMs": 0.30000000074505806,
+      "generateMs": 0,
+      "parseMs": 35.30000000074506,
+      "refMs": 0.5,
+      "worker": null,
+      "direct": {
+        "active": true,
+        "biome": 0,
+        "materialMaps": [],
+        "vertexFieldBytes": 8848372
+      },
+      "firstDrawMs": 354.3999999985099,
+      "firstPresentMs": 390.5
+    }
+  ]
+}
