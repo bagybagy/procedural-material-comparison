@@ -1,5 +1,6 @@
-# MISTWAKE / Procedural Enemy Lab
+# Procedural Material Comparison
 
-公開用の2体の技術デモです。詳細の計測条件と制作工程は index.html に記載しています。
-この公開デモはゲーム本編や制作リポジトリ全体を公開するものではありません。
-Three.js・meshoptimizer のライセンスは同梱ファイルを参照してください。
+画像テクスチャと数式直接描画の比較。
+
+操作デモ: index.html。方式、先行研究、計測条件: details.html。
+第三者ライブラリのライセンスは同梱ファイルを参照。
