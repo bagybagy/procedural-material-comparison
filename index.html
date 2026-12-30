@@ -30,8 +30,8 @@ button,select,a{font-size:13px;padding:8px 10px;border-radius:5px}
 <div class="group" id="clips"><button data-v="Walk">歩行</button><button data-v="Brace">荷重と復帰</button></div>
 <a href="details.html">技術・実測 ↗</a></nav>
 <section class="forms">
-<span class="source a">左：画像材質 ／ 右：数式直接描画</span><div class="group" id="area"></div>
-<span id="metrics"></span><div class="key-metrics"><span>材質画像 <b>24→0枚</b></span><span>7地域型配布 <b>−43.1%</b> 123.28→70.15 MiB</span><span>GPU時間 <b id="gpu-stat">0.525→0.531 ms</b> (RTX 5070 Ti)</span></div>
+<span class="source a">左：画像材質 ／ 右：数式直接描画（同一高密度形状）</span><div class="group" id="area"></div>
+<span id="metrics"></span><div class="key-metrics"><span>4LOD・2種7地域型（共通モデル、容量試算） <b>通常RGBA8 883.3 → BC7 227.3 → 数式 8.7 MiB</b></span><span>実JPEG/PNG基準 <b>46.5→8.7 MiB（−81.3%）</b></span><span>GPU時間 <b id="gpu-stat">0.525→0.531 ms</b> (RTX 5070 Ti)</span></div>
 </section></header>
 <main><div id="intro-preview"><video id="instant" autoplay muted loop playsinline preload="auto" poster="assets/materials-preview.jpg" src="assets/materials-preview.mp4"></video><div class="preview-label" style="background:rgba(16,25,31,.9);padding:6px;top:0"><span>左：画像テクスチャ</span><span>右：数式直接描画（画像0枚）</span></div></div><canvas id="screen" aria-label="Flash 自作材質の比較"></canvas><div id="message">実物のリグを読み込んでいます</div></main>
 <footer>
