@@ -1,0 +1,218 @@
+[
+  {
+    "species": "tortoise",
+    "variant": "base",
+    "slot": 0,
+    "label": "色（ベースカラー）",
+    "file": "map-1ee16a7b5a6d.jpg",
+    "bytes": 3144520,
+    "sha256": "1ee16a7b5a6dc6f5641bb6c0b4ee90bf49fb49f792bad40d5582e07ea08e4f34"
+  },
+  {
+    "species": "tortoise",
+    "variant": "base",
+    "slot": 1,
+    "label": "粗さ・金属度・環境遮蔽",
+    "file": "map-785b85b9ebfe.jpg",
+    "bytes": 824794,
+    "sha256": "785b85b9ebfe0022b983ed9b168607513afc3e946285fcf6f120a93e5d0835e0"
+  },
+  {
+    "species": "tortoise",
+    "variant": "base",
+    "slot": 2,
+    "label": "法線（凹凸）",
+    "file": "map-f79ae15f4122.jpg",
+    "bytes": 910233,
+    "sha256": "f79ae15f41221088b3daf3f8c6b36974a24c7966ad1aa1b8e6c03423977b9a2d"
+  },
+  {
+    "species": "tortoise",
+    "variant": "river",
+    "slot": 0,
+    "label": "色（ベースカラー）",
+    "file": "map-1bba2b8c4e5f.jpg",
+    "bytes": 2850842,
+    "sha256": "1bba2b8c4e5ffbb1fc602d87feebc91b0cfd509444e3947809790280847c3f1b"
+  },
+  {
+    "species": "tortoise",
+    "variant": "river",
+    "slot": 1,
+    "label": "粗さ・金属度・環境遮蔽",
+    "file": "map-3eacc81a1c4c.jpg",
+    "bytes": 855941,
+    "sha256": "3eacc81a1c4c75d4caa072e7db142239ea9fd813358056434ca9cdcfd156ed01"
+  },
+  {
+    "species": "tortoise",
+    "variant": "river",
+    "slot": 2,
+    "label": "法線（凹凸）",
+    "file": "map-f79ae15f4122.jpg",
+    "bytes": 910233,
+    "sha256": "f79ae15f41221088b3daf3f8c6b36974a24c7966ad1aa1b8e6c03423977b9a2d"
+  },
+  {
+    "species": "tortoise",
+    "variant": "snow",
+    "slot": 0,
+    "label": "色（ベースカラー）",
+    "file": "map-5c1c45ec3b1f.jpg",
+    "bytes": 3695817,
+    "sha256": "5c1c45ec3b1f95814309917e7cd2e82feabcb67253aed54171c9dd6d27e3d35c"
+  },
+  {
+    "species": "tortoise",
+    "variant": "snow",
+    "slot": 1,
+    "label": "粗さ・金属度・環境遮蔽",
+    "file": "map-77aa18ad94a2.jpg",
+    "bytes": 1108406,
+    "sha256": "77aa18ad94a2e935652a900947b55204b85f28220a7a3299f6466dc4355fac75"
+  },
+  {
+    "species": "tortoise",
+    "variant": "snow",
+    "slot": 2,
+    "label": "法線（凹凸）",
+    "file": "map-21c5b9416461.jpg",
+    "bytes": 1026896,
+    "sha256": "21c5b94164614a573ec96027de23d1e1f97891e78cea6e8626c3fead10b2be9b"
+  },
+  {
+    "species": "tortoise",
+    "variant": "coast",
+    "slot": 0,
+    "label": "色（ベースカラー）",
+    "file": "map-cdc68ce736ab.jpg",
+    "bytes": 4055832,
+    "sha256": "cdc68ce736ab9c1dafd7a58b793d5020a14d8635691742e3995b8078e7096779"
+  },
+  {
+    "species": "tortoise",
+    "variant": "coast",
+    "slot": 1,
+    "label": "粗さ・金属度・環境遮蔽",
+    "file": "map-f0f591e8ecf9.jpg",
+    "bytes": 1086604,
+    "sha256": "f0f591e8ecf9f1e50b5a0ee85d93c42f5bb14a1f4c6e0aba2bf54cd2f2615198"
+  },
+  {
+    "species": "tortoise",
+    "variant": "coast",
+    "slot": 2,
+    "label": "法線（凹凸）",
+    "file": "map-3f5683290f11.jpg",
+    "bytes": 1026360,
+    "sha256": "3f5683290f112fc49a792c40be7654ab6ed2394f8b7005972e5df060fb5338b4"
+  },
+  {
+    "species": "golem",
+    "variant": "base",
+    "slot": 0,
+    "label": "色（ベースカラー）",
+    "file": "map-b36b4334ce40.jpg",
+    "bytes": 3913855,
+    "sha256": "b36b4334ce405618923fe70077fdb5cae3143964de02e14637f0089ac7169b2a"
+  },
+  {
+    "species": "golem",
+    "variant": "base",
+    "slot": 1,
+    "label": "粗さ・金属度・環境遮蔽",
+    "file": "map-debc4cb05211.jpg",
+    "bytes": 1126675,
+    "sha256": "debc4cb05211fd0b7906e9e715337ab75dd330f1f1c605fd90eed8eb86b36be6"
+  },
+  {
+    "species": "golem",
+    "variant": "base",
+    "slot": 2,
+    "label": "法線（凹凸）",
+    "file": "map-5a85729e2643.jpg",
+    "bytes": 1097367,
+    "sha256": "5a85729e2643a696ee68335eadec29ae36a240acdeb86b6cc4ec7eb52224f325"
+  },
+  {
+    "species": "golem",
+    "variant": "base",
+    "slot": 3,
+    "label": "発光",
+    "file": "map-238ffd18519e.png",
+    "bytes": 21379,
+    "sha256": "238ffd18519ecd6814e2b433e0ba562a1632aff4345059f7152231684cd13dd4"
+  },
+  {
+    "species": "golem",
+    "variant": "forest",
+    "slot": 0,
+    "label": "色（ベースカラー）",
+    "file": "map-b8282df29a16.jpg",
+    "bytes": 4563530,
+    "sha256": "b8282df29a16e1db0c6492a251bffcab2701910c15b3b9b3418181443d6f03be"
+  },
+  {
+    "species": "golem",
+    "variant": "forest",
+    "slot": 1,
+    "label": "粗さ・金属度・環境遮蔽",
+    "file": "map-80334a967ea3.jpg",
+    "bytes": 1505974,
+    "sha256": "80334a967ea33f72d993dcd4cc5a9b33a9f9f5e6db165c8737007b33cfddc4e2"
+  },
+  {
+    "species": "golem",
+    "variant": "forest",
+    "slot": 2,
+    "label": "法線（凹凸）",
+    "file": "map-7943e9f7c424.jpg",
+    "bytes": 1261667,
+    "sha256": "7943e9f7c424ee63e484ea2c2c64ad141bd0eec566d63c92ef3bc9c3657ee4fa"
+  },
+  {
+    "species": "golem",
+    "variant": "forest",
+    "slot": 3,
+    "label": "発光",
+    "file": "map-238ffd18519e.png",
+    "bytes": 21379,
+    "sha256": "238ffd18519ecd6814e2b433e0ba562a1632aff4345059f7152231684cd13dd4"
+  },
+  {
+    "species": "golem",
+    "variant": "lake",
+    "slot": 0,
+    "label": "色（ベースカラー）",
+    "file": "map-2535c47b89e4.jpg",
+    "bytes": 4445331,
+    "sha256": "2535c47b89e4967e5c89f8fc0c65efcb9297b772d26d60241376cf5ef96f034a"
+  },
+  {
+    "species": "golem",
+    "variant": "lake",
+    "slot": 1,
+    "label": "粗さ・金属度・環境遮蔽",
+    "file": "map-ae624abd20f1.jpg",
+    "bytes": 1123697,
+    "sha256": "ae624abd20f146c6a752f1c6ad0c38d72e2ba9e6396813512ae9aa82d9e523d4"
+  },
+  {
+    "species": "golem",
+    "variant": "lake",
+    "slot": 2,
+    "label": "法線（凹凸）",
+    "file": "map-5a85729e2643.jpg",
+    "bytes": 1097367,
+    "sha256": "5a85729e2643a696ee68335eadec29ae36a240acdeb86b6cc4ec7eb52224f325"
+  },
+  {
+    "species": "golem",
+    "variant": "lake",
+    "slot": 3,
+    "label": "発光",
+    "file": "map-238ffd18519e.png",
+    "bytes": 21379,
+    "sha256": "238ffd18519ecd6814e2b433e0ba562a1632aff4345059f7152231684cd13dd4"
+  }
+]
